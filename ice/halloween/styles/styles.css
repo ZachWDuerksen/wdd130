@@ -1,0 +1,42 @@
+/* Add your CSS here to style your halloween page */
+
+@import url('https://googleapis.com');
+
+body {
+  font-family: 'Garamond', 'Georgia', serif;
+  background: linear-gradient(to bottom, #d2902d, #020202);
+  color: #ffffff;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 50px;
+}
+
+nav li {
+    cursor: pointer;
+    font-size: 1.2rem;
+    float: left;
+    padding: 10px;
+}
+
+nav li:hover {
+    background-color: #ff6600;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3em;
+
+}
+
+h2 {
+  font-size: 1.5em;
+  text-align: center;
+}

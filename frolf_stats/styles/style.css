@@ -1,0 +1,95 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+#content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 20px;
+    padding: 20px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+.logo {
+    border: 2px dashed black;
+    padding: 30px;
+}
+
+.title {
+    border: 2px dashed black;
+    padding: 30px;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border: 2px solid black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+main {
+    border: 2px solid black;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.welcome {
+    text-align: center;
+    border: 2px dashed black;
+    padding: 20px;
+}
+
+.large-image {
+    border: 2px dashed black;
+    padding: 80px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    border: 2px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+
+.image {
+    border: 2px dashed black;
+    padding: 60px;
+    text-align: center;
+}
+
+.information {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    border: 2px dashed black;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.description {
+    border: 1px dashed black;
+    padding: 20px;
+}
+
+footer {
+    border: 2px solid black;
+    padding: 30px;
+    margin-top: 10px;
+    text-align: center;
+}

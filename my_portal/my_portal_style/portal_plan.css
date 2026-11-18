@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+French+Canon&family=Lato:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+    --primary-color: #351426;
+    --secondary-color: #a1bc8a;
+    --accent1-color: dimgrey;
+    --accent2-color: #36454F;
+
+    --heading-font: "IM Fell French Canon", Georgia, serif;
+    --paragraph-font: "Lato", Helvetica, sans-serif;
+
+    --headline-color-on-white: #351426;
+    --headline-color-on-color: #FFFFFF;
+    
+    --paragraph-color-on-white: #36454F; 
+    --paragraph-color-on-color: #FFFFFF; 
+    --paragraph-background-color: #A1BC8A;
+
+    --nav-link-color: #FFFFFF;
+    --nav-background-color: #351426;
+    
+    --nav-hover-link-color: #36454F;       
+    --nav-hover-background-color: #A1BC8A; 
+}
+
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1em;
+    background-color: #FFFFFF;
+    font-family: var(--paragraph-font);
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--paragraph-color-on-white);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1em auto;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #EAEAEA;
+    margin: 2em 0;
+}
+
+header {
+    text-align: center;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    padding: 1.5em 1em;
+}
+
+header h1, header h2 {
+    color: #FFFFFF;
+    margin: 0.2em 0;
+}
+
+header img.logo {
+    width: 120px;
+    margin: 1em auto 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--heading-font);
+    color: var(--headline-color-on-white);
+    font-weight: normal;
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 2em; margin-top: 1.2em; border-bottom: 2px solid var(--secondary-color); padding-bottom: 0.2em;}
+h3 { font-size: 1.5em; margin-top: 1em; }
+h4 { font-size: 1.2em; }
+
+.heading-sample {
+    font-family: var(--heading-font);
+    font-size: 1.8em;
+    color: var(--primary-color);
+}
+
+a {
+    color: var(--primary-color);
+    transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+    color: #000000;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: var(--nav-background-color);
+    margin: 1em auto 0;
+    max-width: fit-content;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+nav a {
+    text-align: center;
+    color: var(--nav-link-color);
+    text-decoration: none;
+    padding: 0.8em 1.5em;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--nav-hover-link-color);
+    background-color: var(--nav-hover-background-color);
+}
+
+.colors {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    font-weight: bold;
+}
+
+.colors td {
+    padding: 2em 1em;
+    border: 1px solid #CCCCCC;
+    width: 25%;
+}
+
+.primary {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.secondary {
+    background-color: var(--secondary-color);
+    color: #36454F; 
+}
+
+.accent1 {
+    background-color: var(--accent1-color);
+    color: #FFFFFF; 
+}
+
+.accent2 {
+    background-color: var(--accent2-color);
+    color: #FFFFFF; 
+}
+
+.colored {
+    background-color: var(--paragraph-background-color);
+    color: #36454F; 
+    padding: 1.2em;
+    border-left: 6px solid var(--primary-color);
+}
+
+
+.sitemap {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 0.5em;
+    text-align: center;
+    margin: 1.5em 0;
+}
+
+.sitemap div {
+    padding: 1em;
+    border: 1px solid var(--primary-color);
+    font-weight: bold;
+}
+
+.sm-home {
+    grid-column: 2;
+    background-color: var(--secondary-color);
+    color: #36454F;
+}
+
+.sm-page2 {
+    grid-column: 1;
+    grid-row: 2;
+    background-color: var(--accent2-color);
+    color: #FFFFFF;
+}
+
+.sm-page3 {
+    grid-column: 3;
+    grid-row: 2;
+    background-color: var(--accent2-color);
+    color: #FFFFFF;
+}
+
+.top, .left, .right { 
+    border: none !important; 
+}
